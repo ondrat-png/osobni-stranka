@@ -1,4 +1,10 @@
-# Osobní stránka – Přístupnost
+# Osobní stránka – Ondřej Tomášek
+
+Jednoduchá responzivní osobní prezentace vytvořená v sémantickém HTML5 a CSS3. Stránka obsahuje sekce *O mně*, *Projekty*, *Dovednosti* a *Kontakt*, přizpůsobuje se systémovým nastavením uživatele a splňuje požadavky přístupnosti podle standardu WCAG 2.2 na úrovni AA.
+
+## Nasazená verze
+
+Živou stránku najdete na adrese: **https://ondrat-png.github.io/osobni-stranka/**
 
 ## Media rules
 
